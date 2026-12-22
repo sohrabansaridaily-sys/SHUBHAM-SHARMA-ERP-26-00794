@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College TechFest 2026 - Event Registration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Rungta TechFest 2026 Registration</h1>
+        <p class="desc">
+            Join the annual technical festival at Rungta International Skills University, Bhilai! 
+            Register below to participate in coding challenges, web design sprints, and robotics showcases.
+        </p>
+
+        <form action="#" method="post">
+            <label for="fullname">Participant Name:</label>
+            <input type="text" id="fullname" name="fullname" value="Shubham Sharma" placeholder="Enter your full name" required>
+
+            <label for="email">Email Address:</label>
+            <input type="email" id="email" name="email" placeholder="example@university.edu" required>
+
+            <label for="phone">Phone Number:</label>
+            <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" placeholder="10-digit mobile number" required>
+
+            <label for="dob">Date of Birth:</label>
+            <input type="date" id="dob" name="dob" required>
+
+            <label for="category">Event Category:</label>
+            <select id="category" name="category" required>
+                <option value="">-- Select an Event --</option>
+                <option value="hackathon">24-Hour Hackathon</option>
+                <option value="webdesign">Web Design Challenge</option>
+                <option value="coding">Competitive Coding</option>
+                <option value="quiz">Tech Quiz</option>
+            </select>
+
+            <div class="checkbox-group">
+                <input type="checkbox" id="terms" name="terms" required>
+                <label for="terms">I accept the event terms and conditions.</label>
+            </div>
+
+            <div class="btn-group">
+                <button type="submit">Submit</button>
+                <button type="reset">Reset</button>
+            </div>
+        </form>
+    </div>
+</body>
+</html>
